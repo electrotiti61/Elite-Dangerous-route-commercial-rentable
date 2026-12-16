@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Routes commerciales Elite Dangerous</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f6f4f1;--card:#fff;--text:#1d1b19;--muted:#6b655e;--line:#ddd7cf;--accent:#d95f0e;--good:#1a7f45;--bad:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#17150f;--card:#221f18;--text:#f1ece4;--muted:#a39b8f;--line:#3a352b;--accent:#ff8a3d;--good:#5fd38d;--bad:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:0 0 4px}.sub{color:var(--muted);margin:0 0 14px}
+.bar{display:flex;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px}
+label{display:flex;flex-direction:column;font-size:12px;color:var(--muted);gap:3px;width:170px}
+input,select{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 8px;width:100%}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:860px}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);white-space:nowrap}tr:last-child td{border-bottom:0}
+.num{text-align:right;white-space:nowrap}.small{font-size:12px;color:var(--muted)}
+.good{color:var(--good);font-weight:700}.warn{color:var(--bad);font-size:12px}.msg{padding:18px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<h1>Routes commerciales les plus rentables</h1>
+<p class="sub" id="gen">Chargement…</p>
+<div class="bar">
+  <label>Système de vente<select id="sys"></select></label>
+  <label>Capacité de soute (t)<input id="cargo" type="number" min="1" value="340"></label>
+</div>
+<div class="wrap"><table>
+<thead><tr><th>Produit</th><th>Achat (système / station)</th><th class="num">Distance de saut</th>
+<th>Vente (système / station)</th><th class="num">Coût d’achat</th><th class="num">Revente</th><th class="num">Profit</th></tr></thead>
+<tbody id="rows"></tbody></table><div id="msg" class="msg"></div></div>
+</main>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)}, nf=new Intl.NumberFormat("fr-FR"), data=null;
+var fmt=function(n){return nf.format(Math.round(n))+" Cr"};
+function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+try{var p=JSON.parse(localStorage.getItem("prefs")||"{}");if(p.cargo)$("cargo").value=p.cargo}catch(e){}
+function render(){
+  if(!data)return;
+  var cargo=Math.max(1,+$("cargo").value||1), list=(data.systems[$("sys").value]||[]).map(function(r){
+    return {r:r,cost:r.from.price*cargo,rev:r.to.price*cargo,profit:r.profit_per_t*cargo}}).sort(function(a,b){return b.profit-a.profit});
+  var tb=$("rows");tb.textContent="";
+  list.forEach(function(x){var r=x.r,tr=el("tr");
+    tr.appendChild(el("td",r.commodity)).style.fontWeight="700";
+    var a=el("td");a.appendChild(el("div",r.from.system));a.appendChild(el("div",r.from.station+" · "+nf.format(r.from.ls)+" Ls","small"));tr.appendChild(a);
+    tr.appendChild(el("td",nf.format(r.ly)+" Ly","num"));
+    var b=el("td");b.appendChild(el("div",r.to.system));b.appendChild(el("div",r.to.station+" · "+nf.format(r.to.ls)+" Ls","small"));tr.appendChild(b);
+    var c=el("td",null,"num");c.appendChild(el("div",fmt(x.cost)));c.appendChild(el("div",nf.format(r.from.price)+" × "+nf.format(cargo),"small"));
+    if(r.from.supply<cargo)c.appendChild(el("div","stock : "+nf.format(r.from.supply)+" t seulement","warn"));tr.appendChild(c);
+    var d=el("td",null,"num");d.appendChild(el("div",fmt(x.rev)));d.appendChild(el("div",nf.format(r.to.price)+" × "+nf.format(cargo),"small"));
+    if(r.to.demand<cargo)d.appendChild(el("div","demande : "+nf.format(r.to.demand)+" t seulement","warn"));tr.appendChild(d);
+    tr.appendChild(el("td",fmt(x.profit),"num good"));tb.appendChild(tr)});
+  $("msg").textContent=list.length?"":"Aucune route rentable trouvée aujourd’hui pour ce système.";
+}
+$("sys").onchange=render;
+$("cargo").oninput=function(){try{localStorage.setItem("prefs",JSON.stringify({cargo:$("cargo").value}))}catch(e){}render()};
+fetch("data.json?"+Date.now()).then(function(r){return r.json()}).then(function(j){
+  data=j;Object.keys(j.systems).forEach(function(s){var o=el("option",s);o.value=s;$("sys").appendChild(o)});
+  var d=new Date(j.generated_at);
+  $("gen").textContent="Dernière mise à jour : "+d.toLocaleString("fr-FR")+" · prix de moins de "+j.settings.max_age_hours+" h · jusqu’à "+j.settings.max_buy_distance_ly+" Ly du système de vente";
+  render();
+}).catch(function(){$("gen").textContent="";$("msg").textContent="Données indisponibles : le script n’a pas encore tourné."});
+})();
+</script>
+</body>
+</html>
