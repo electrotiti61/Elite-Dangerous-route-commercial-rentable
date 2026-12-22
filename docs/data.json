@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:25:01+00:00",
+ "generated_at": "2026-12-22T06:15:20+00:00",
  "settings": {
   "max_buy_distance_ly": 40,
   "min_profit_per_t": 10000,
@@ -7,6 +7,217 @@
   "max_age_hours": 72
  },
  "systems": {
-  "Cubeo": []
+  "Cubeo": [
+   {
+    "commodity": "Silver",
+    "ly": 29.32,
+    "profit_per_t": 15419,
+    "from": {
+     "system": "Dyestla",
+     "station": "McKie Landing",
+     "ls": 367.757361,
+     "price": 33483,
+     "supply": 838,
+     "age": 61.70132642694444
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.519536,
+     "price": 48902,
+     "demand": 683209,
+     "age": 6.933318591111111
+    }
+   },
+   {
+    "commodity": "Silver",
+    "ly": 34.52,
+    "profit_per_t": 15419,
+    "from": {
+     "system": "Cenu Ku",
+     "station": "Heinemann Station",
+     "ls": 2315.424541,
+     "price": 33483,
+     "supply": 2488,
+     "age": 39.63521565361111
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.519536,
+     "price": 48902,
+     "demand": 683209,
+     "age": 6.933318591111111
+    }
+   },
+   {
+    "commodity": "Cobalt",
+    "ly": 29.32,
+    "profit_per_t": 12179,
+    "from": {
+     "system": "Dyestla",
+     "station": "McKie Landing",
+     "ls": 367.757361,
+     "price": 2584,
+     "supply": 3879,
+     "age": 61.71161486333333
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.519536,
+     "price": 14763,
+     "demand": 3038586,
+     "age": 6.933318586111111
+    }
+   },
+   {
+    "commodity": "Cobalt",
+    "ly": 16.14,
+    "profit_per_t": 12169,
+    "from": {
+     "system": "Chinovane",
+     "station": "Herschel Mines",
+     "ls": 462.668469,
+     "price": 2594,
+     "supply": 487,
+     "age": 67.06727748722221
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.519536,
+     "price": 14763,
+     "demand": 3038586,
+     "age": 6.933318586111111
+    }
+   },
+   {
+    "commodity": "Tritium",
+    "ly": 37.39,
+    "profit_per_t": 12066,
+    "from": {
+     "system": "Tucanae Sector CG-W b2-0",
+     "station": "Cellarius Beacon",
+     "ls": 496.877927,
+     "price": 49466,
+     "supply": 34203,
+     "age": 52.4176242575
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.519536,
+     "price": 61532,
+     "demand": 122222,
+     "age": 6.933318591944444
+    }
+   },
+   {
+    "commodity": "Gold",
+    "ly": 29.32,
+    "profit_per_t": 12018,
+    "from": {
+     "system": "Dyestla",
+     "station": "McKie Landing",
+     "ls": 367.757361,
+     "price": 43975,
+     "supply": 547,
+     "age": 61.69885219527778
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.519536,
+     "price": 55993,
+     "demand": 388724,
+     "age": 6.933318586944444
+    }
+   },
+   {
+    "commodity": "Gold",
+    "ly": 20.66,
+    "profit_per_t": 11937,
+    "from": {
+     "system": "HIP 117035",
+     "station": "Mayer Platform",
+     "ls": 4345.493564,
+     "price": 44056,
+     "supply": 1139,
+     "age": 27.572274771666667
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.519536,
+     "price": 55993,
+     "demand": 388724,
+     "age": 6.933318586944444
+    }
+   },
+   {
+    "commodity": "Palladium",
+    "ly": 28.32,
+    "profit_per_t": 11884,
+    "from": {
+     "system": "ICZ IR-W d1-75",
+     "station": "Port Ostseecrew.de",
+     "ls": 14.549853,
+     "price": 47229,
+     "supply": 602,
+     "age": 38.95387108333334
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.519536,
+     "price": 59113,
+     "demand": 316082,
+     "age": 6.93331859
+    }
+   },
+   {
+    "commodity": "Tritium",
+    "ly": 29.32,
+    "profit_per_t": 11880,
+    "from": {
+     "system": "Dyestla",
+     "station": "McKie Landing",
+     "ls": 367.757361,
+     "price": 49652,
+     "supply": 463,
+     "age": 61.69484635833333
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.519536,
+     "price": 61532,
+     "demand": 122222,
+     "age": 6.933318591944444
+    }
+   },
+   {
+    "commodity": "Palladium",
+    "ly": 20.66,
+    "profit_per_t": 11659,
+    "from": {
+     "system": "HIP 117035",
+     "station": "Mayer Platform",
+     "ls": 4345.493564,
+     "price": 47454,
+     "supply": 351,
+     "age": 27.570537589444445
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.519536,
+     "price": 59113,
+     "demand": 316082,
+     "age": 6.93331859
+    }
+   }
+  ]
  }
 }
