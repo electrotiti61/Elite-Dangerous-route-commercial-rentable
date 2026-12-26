@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:18:44+00:00",
+ "generated_at": "2026-12-26T06:06:55+00:00",
  "settings": {
   "max_buy_distance_ly": 40,
   "min_profit_per_t": 10000,
@@ -10,86 +10,128 @@
   "Cubeo": [
    {
     "commodity": "Silver",
+    "ly": 27.51,
+    "profit_per_t": 15406,
+    "from": {
+     "system": "Tucanae Sector VT-A c12",
+     "station": "Laurent Landing",
+     "ls": 7.426101,
+     "price": 33496,
+     "supply": 11200,
+     "age": 5.4354041675
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Adelman Station",
+     "ls": 425.05963,
+     "price": 48902,
+     "demand": 668016,
+     "age": 11.31452119
+    }
+   },
+   {
+    "commodity": "Silver",
     "ly": 21.53,
     "profit_per_t": 15332,
     "from": {
      "system": "HIP 1914",
      "station": "Tilley Installation",
-     "ls": 81.347795,
+     "ls": 81.347692,
      "price": 33570,
      "supply": 5601,
-     "age": 6.940879321388889
+     "age": 11.185975219444444
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.064405,
+     "ls": 425.05963,
      "price": 48902,
      "demand": 668016,
-     "age": 7.348733461388888
-    }
-   },
-   {
-    "commodity": "Silver",
-    "ly": 28.32,
-    "profit_per_t": 15321,
-    "from": {
-     "system": "ICZ IR-W d1-75",
-     "station": "Gilliam Prospect",
-     "ls": 3.87081,
-     "price": 33581,
-     "supply": 15187,
-     "age": 56.374401909999996
-    },
-    "to": {
-     "system": "Cubeo",
-     "station": "Adelman Station",
-     "ls": 425.064405,
-     "price": 48902,
-     "demand": 668016,
-     "age": 7.348733461388888
+     "age": 11.31452119
     }
    },
    {
     "commodity": "Cobalt",
-    "ly": 30.94,
-    "profit_per_t": 12179,
+    "ly": 32.27,
+    "profit_per_t": 12232,
     "from": {
-     "system": "Col 285 Sector AV-M b21-3",
-     "station": "Kryyst  Consulting",
-     "ls": 3351.198183,
-     "price": 2584,
-     "supply": 1591811,
-     "age": 16.716933535
+     "system": "Auteini",
+     "station": "Pickering Mine",
+     "ls": 1032.668089,
+     "price": 2531,
+     "supply": 3561,
+     "age": 3.2550332752777775
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.064405,
+     "ls": 425.05963,
      "price": 14763,
      "demand": 2971013,
-     "age": 7.348733455555555
+     "age": 11.314521185
     }
    },
    {
     "commodity": "Cobalt",
-    "ly": 28.32,
-    "profit_per_t": 12105,
+    "ly": 28.91,
+    "profit_per_t": 12221,
     "from": {
-     "system": "ICZ IR-W d1-75",
-     "station": "Gilliam Prospect",
-     "ls": 3.87081,
-     "price": 2658,
-     "supply": 84206,
-     "age": 56.386655276944445
+     "system": "Mabozho",
+     "station": "Stone's Exile",
+     "ls": 379.342609,
+     "price": 2542,
+     "supply": 1047,
+     "age": 6.429199511666667
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.064405,
+     "ls": 425.05963,
      "price": 14763,
      "demand": 2971013,
-     "age": 7.348733455555555
+     "age": 11.314521185
+    }
+   },
+   {
+    "commodity": "Gold",
+    "ly": 27.51,
+    "profit_per_t": 11994,
+    "from": {
+     "system": "Tucanae Sector VT-A c12",
+     "station": "Laurent Landing",
+     "ls": 7.426101,
+     "price": 43999,
+     "supply": 8531,
+     "age": 5.432211089722222
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Adelman Station",
+     "ls": 425.05963,
+     "price": 55993,
+     "demand": 380079,
+     "age": 11.314521186111111
+    }
+   },
+   {
+    "commodity": "Tritium",
+    "ly": 30.63,
+    "profit_per_t": 11968,
+    "from": {
+     "system": "Inupinie",
+     "station": "Naburimannu Survey",
+     "ls": 18.39237,
+     "price": 49564,
+     "supply": 575,
+     "age": 3.0598361719444442
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Adelman Station",
+     "ls": 425.05963,
+     "price": 61532,
+     "demand": 119504,
+     "age": 11.314521190833334
     }
    },
    {
@@ -99,60 +141,39 @@
     "from": {
      "system": "HIP 1914",
      "station": "Tilley Installation",
-     "ls": 81.347795,
+     "ls": 81.347692,
      "price": 44077,
      "supply": 6480,
-     "age": 6.938116560555556
+     "age": 11.183599810277778
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.064405,
+     "ls": 425.05963,
      "price": 55993,
      "demand": 380079,
-     "age": 7.348733456944444
-    }
-   },
-   {
-    "commodity": "Gold",
-    "ly": 28.32,
-    "profit_per_t": 11904,
-    "from": {
-     "system": "ICZ IR-W d1-75",
-     "station": "Gilliam Prospect",
-     "ls": 3.87081,
-     "price": 44089,
-     "supply": 13811,
-     "age": 56.37061680166667
-    },
-    "to": {
-     "system": "Cubeo",
-     "station": "Adelman Station",
-     "ls": 425.064405,
-     "price": 55993,
-     "demand": 380079,
-     "age": 7.348733456944444
+     "age": 11.314521186111111
     }
    },
    {
     "commodity": "Palladium",
-    "ly": 28.32,
-    "profit_per_t": 11470,
+    "ly": 24.55,
+    "profit_per_t": 11497,
     "from": {
-     "system": "ICZ IR-W d1-75",
-     "station": "Gilliam Prospect",
-     "ls": 3.87081,
-     "price": 47643,
-     "supply": 3389,
-     "age": 56.36859976333333
+     "system": "Djalkyries",
+     "station": "Boscovich Survey",
+     "ls": 372.080125,
+     "price": 47616,
+     "supply": 694,
+     "age": 15.845919748333332
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.064405,
+     "ls": 425.05963,
      "price": 59113,
      "demand": 309055,
-     "age": 7.348733460277778
+     "age": 11.314521189166665
     }
    },
    {
@@ -165,15 +186,36 @@
      "ls": 24.172261,
      "price": 47668,
      "supply": 224,
-     "age": 37.42304400333334
+     "age": 61.22508631083333
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.064405,
+     "ls": 425.05963,
      "price": 59113,
      "demand": 309055,
-     "age": 7.348733460277778
+     "age": 11.314521189166665
+    }
+   },
+   {
+    "commodity": "Tritium",
+    "ly": 22.3,
+    "profit_per_t": 11395,
+    "from": {
+     "system": "Theta Octantis",
+     "station": "Nouvel Platform",
+     "ls": 469.966516,
+     "price": 50137,
+     "supply": 201,
+     "age": 9.525113814166666
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Adelman Station",
+     "ls": 425.05963,
+     "price": 61532,
+     "demand": 119504,
+     "age": 11.314521190833334
     }
    }
   ]
