@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:06:55+00:00",
+ "generated_at": "2026-12-27T06:06:38+00:00",
  "settings": {
   "max_buy_distance_ly": 40,
   "min_profit_per_t": 10000,
@@ -18,15 +18,15 @@
      "ls": 7.426101,
      "price": 33496,
      "supply": 11200,
-     "age": 5.4354041675
+     "age": 6.826085496666667
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.05963,
+     "ls": 425.085325,
      "price": 48902,
      "demand": 668016,
-     "age": 11.31452119
+     "age": 2.1579998866666665
     }
    },
    {
@@ -39,15 +39,36 @@
      "ls": 81.347692,
      "price": 33570,
      "supply": 5601,
-     "age": 11.185975219444444
+     "age": 35.181167091111114
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.05963,
+     "ls": 425.085325,
      "price": 48902,
      "demand": 668016,
-     "age": 11.31452119
+     "age": 2.1579998866666665
+    }
+   },
+   {
+    "commodity": "Cobalt",
+    "ly": 27.89,
+    "profit_per_t": 12232,
+    "from": {
+     "system": "Ngbandi",
+     "station": "Howe's Pride",
+     "ls": 815.91822,
+     "price": 2531,
+     "supply": 1520,
+     "age": 21.71556826361111
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Adelman Station",
+     "ls": 425.085325,
+     "price": 14763,
+     "demand": 2971013,
+     "age": 2.1579998783333334
     }
    },
    {
@@ -60,36 +81,36 @@
      "ls": 1032.668089,
      "price": 2531,
      "supply": 3561,
-     "age": 3.2550332752777775
+     "age": 27.249616703611114
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.05963,
+     "ls": 425.085325,
      "price": 14763,
      "demand": 2971013,
-     "age": 11.314521185
+     "age": 2.1579998783333334
     }
    },
    {
-    "commodity": "Cobalt",
-    "ly": 28.91,
-    "profit_per_t": 12221,
+    "commodity": "Tritium",
+    "ly": 37.1,
+    "profit_per_t": 12138,
     "from": {
-     "system": "Mabozho",
-     "station": "Stone's Exile",
-     "ls": 379.342609,
-     "price": 2542,
-     "supply": 1047,
-     "age": 6.429199511666667
+     "system": "Col 285 Sector VY-P b19-1",
+     "station": "Gamow Enterprise",
+     "ls": 658.473161,
+     "price": 49394,
+     "supply": 4973,
+     "age": 0.9320379719444444
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.05963,
-     "price": 14763,
-     "demand": 2971013,
-     "age": 11.314521185
+     "ls": 425.085325,
+     "price": 61532,
+     "demand": 119504,
+     "age": 2.1579998880555555
     }
    },
    {
@@ -102,15 +123,15 @@
      "ls": 7.426101,
      "price": 43999,
      "supply": 8531,
-     "age": 5.432211089722222
+     "age": 6.823144101944445
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.05963,
+     "ls": 425.085325,
      "price": 55993,
      "demand": 380079,
-     "age": 11.314521186111111
+     "age": 2.15799988
     }
    },
    {
@@ -123,36 +144,36 @@
      "ls": 18.39237,
      "price": 49564,
      "supply": 575,
-     "age": 3.0598361719444442
+     "age": 27.055371193611112
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.05963,
+     "ls": 425.085325,
      "price": 61532,
      "demand": 119504,
-     "age": 11.314521190833334
+     "age": 2.1579998880555555
     }
    },
    {
     "commodity": "Gold",
-    "ly": 21.53,
-    "profit_per_t": 11916,
+    "ly": 24.01,
+    "profit_per_t": 11937,
     "from": {
-     "system": "HIP 1914",
-     "station": "Tilley Installation",
-     "ls": 81.347692,
-     "price": 44077,
-     "supply": 6480,
-     "age": 11.183599810277778
+     "system": "Tumuzgo",
+     "station": "Luu Hub",
+     "ls": 7.690989,
+     "price": 44056,
+     "supply": 454,
+     "age": 9.008143946944445
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.05963,
+     "ls": 425.085325,
      "price": 55993,
      "demand": 380079,
-     "age": 11.314521186111111
+     "age": 2.15799988
     }
    },
    {
@@ -165,57 +186,36 @@
      "ls": 372.080125,
      "price": 47616,
      "supply": 694,
-     "age": 15.845919748333332
+     "age": 39.84130976
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.05963,
+     "ls": 425.085325,
      "price": 59113,
      "demand": 309055,
-     "age": 11.314521189166665
+     "age": 2.157999885277778
     }
    },
    {
     "commodity": "Palladium",
-    "ly": 16.38,
-    "profit_per_t": 11445,
+    "ly": 31.6,
+    "profit_per_t": 11336,
     "from": {
-     "system": "Ehlanda",
-     "station": "Gottlob Frege Point",
-     "ls": 24.172261,
-     "price": 47668,
-     "supply": 224,
-     "age": 61.22508631083333
+     "system": "HIP 10786",
+     "station": "Reinhold Hub",
+     "ls": 106.942092,
+     "price": 47777,
+     "supply": 14652,
+     "age": 16.301032278055555
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.05963,
+     "ls": 425.085325,
      "price": 59113,
      "demand": 309055,
-     "age": 11.314521189166665
-    }
-   },
-   {
-    "commodity": "Tritium",
-    "ly": 22.3,
-    "profit_per_t": 11395,
-    "from": {
-     "system": "Theta Octantis",
-     "station": "Nouvel Platform",
-     "ls": 469.966516,
-     "price": 50137,
-     "supply": 201,
-     "age": 9.525113814166666
-    },
-    "to": {
-     "system": "Cubeo",
-     "station": "Adelman Station",
-     "ls": 425.05963,
-     "price": 61532,
-     "demand": 119504,
-     "age": 11.314521190833334
+     "age": 2.157999885277778
     }
    }
   ]
