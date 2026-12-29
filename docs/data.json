@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:24:49+00:00",
+ "generated_at": "2026-12-29T06:48:30+00:00",
  "settings": {
   "max_buy_distance_ly": 40,
   "min_profit_per_t": 10000,
@@ -18,36 +18,36 @@
      "ls": 7.426101,
      "price": 33496,
      "supply": 11200,
-     "age": 31.128997618333333
+     "age": 55.52745565083333
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.112711,
+     "ls": 425.085072,
      "price": 48788,
      "demand": 275065,
-     "age": 4.472881257777778
+     "age": 2.0373426955555556
     }
    },
    {
     "commodity": "Silver",
-    "ly": 21.53,
-    "profit_per_t": 15218,
+    "ly": 31.4,
+    "profit_per_t": 15199,
     "from": {
-     "system": "HIP 1914",
-     "station": "Tilley Installation",
-     "ls": 81.347692,
-     "price": 33570,
-     "supply": 5601,
-     "age": 59.484830585277784
+     "system": "Kalaik",
+     "station": "Ferguson Survey",
+     "ls": 405.735483,
+     "price": 33589,
+     "supply": 3307,
+     "age": 10.071229879166665
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.112711,
+     "ls": 425.085072,
      "price": 48788,
      "demand": 275065,
-     "age": 4.472881257777778
+     "age": 2.0373426955555556
     }
    },
    {
@@ -60,15 +60,15 @@
      "ls": 7.426101,
      "price": 43999,
      "supply": 8531,
-     "age": 31.126404584444444
+     "age": 55.524338005000004
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.112711,
+     "ls": 425.085072,
      "price": 55883,
      "demand": 156503,
-     "age": 4.472881246388889
+     "age": 2.037342691111111
     }
    },
    {
@@ -81,36 +81,36 @@
      "ls": 7.690989,
      "price": 44056,
      "supply": 454,
-     "age": 33.31140442694444
+     "age": 57.70933786916667
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.112711,
+     "ls": 425.085072,
      "price": 55883,
      "demand": 156503,
-     "age": 4.472881246388889
+     "age": 2.037342691111111
     }
    },
    {
     "commodity": "Palladium",
-    "ly": 24.55,
-    "profit_per_t": 11405,
+    "ly": 31.4,
+    "profit_per_t": 11539,
     "from": {
-     "system": "Djalkyries",
-     "station": "Boscovich Survey",
-     "ls": 372.080125,
-     "price": 47616,
-     "supply": 694,
-     "age": 64.14261575277777
+     "system": "Kalaik",
+     "station": "Ferguson Survey",
+     "ls": 405.735483,
+     "price": 47482,
+     "supply": 375,
+     "age": 10.062137344444444
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.112711,
+     "ls": 425.085072,
      "price": 59021,
      "demand": 127258,
-     "age": 4.472881254722222
+     "age": 2.037342694722222
     }
    },
    {
@@ -123,15 +123,15 @@
      "ls": 106.942092,
      "price": 47777,
      "supply": 14652,
-     "age": 40.602338260555555
+     "age": 64.99880402444445
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.112711,
+     "ls": 425.085072,
      "price": 59021,
      "demand": 127258,
-     "age": 4.472881254722222
+     "age": 2.037342694722222
     }
    }
   ]
