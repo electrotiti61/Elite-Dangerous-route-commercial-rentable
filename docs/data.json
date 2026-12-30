@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:48:30+00:00",
+ "generated_at": "2026-12-30T06:17:55+00:00",
  "settings": {
   "max_buy_distance_ly": 40,
   "min_profit_per_t": 10000,
@@ -10,23 +10,23 @@
   "Cubeo": [
    {
     "commodity": "Silver",
-    "ly": 27.51,
-    "profit_per_t": 15292,
+    "ly": 20.66,
+    "profit_per_t": 15235,
     "from": {
-     "system": "Tucanae Sector VT-A c12",
-     "station": "Laurent Landing",
-     "ls": 7.426101,
-     "price": 33496,
-     "supply": 11200,
-     "age": 55.52745565083333
+     "system": "HIP 117035",
+     "station": "Kapteyn Port",
+     "ls": 4342.762631,
+     "price": 33553,
+     "supply": 1686,
+     "age": 3.7399353525
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.085072,
+     "ls": 425.088426,
      "price": 48788,
      "demand": 275065,
-     "age": 2.0373426955555556
+     "age": 3.7351962033333335
     }
    },
    {
@@ -39,57 +39,78 @@
      "ls": 405.735483,
      "price": 33589,
      "supply": 3307,
-     "age": 10.071229879166665
+     "age": 33.55802745555555
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.085072,
+     "ls": 425.088426,
      "price": 48788,
      "demand": 275065,
-     "age": 2.0373426955555556
+     "age": 3.7351962033333335
     }
    },
    {
     "commodity": "Gold",
-    "ly": 27.51,
-    "profit_per_t": 11884,
-    "from": {
-     "system": "Tucanae Sector VT-A c12",
-     "station": "Laurent Landing",
-     "ls": 7.426101,
-     "price": 43999,
-     "supply": 8531,
-     "age": 55.524338005000004
-    },
-    "to": {
-     "system": "Cubeo",
-     "station": "Adelman Station",
-     "ls": 425.085072,
-     "price": 55883,
-     "demand": 156503,
-     "age": 2.037342691111111
-    }
-   },
-   {
-    "commodity": "Gold",
-    "ly": 24.01,
+    "ly": 20.66,
     "profit_per_t": 11827,
     "from": {
-     "system": "Tumuzgo",
-     "station": "Luu Hub",
-     "ls": 7.690989,
+     "system": "HIP 117035",
+     "station": "Kapteyn Port",
+     "ls": 4342.762631,
      "price": 44056,
-     "supply": 454,
-     "age": 57.70933786916667
+     "supply": 1201,
+     "age": 3.737392637222222
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.428503,
+     "price": 55883,
+     "demand": 160063,
+     "age": 9.248529584166667
+    }
+   },
+   {
+    "commodity": "Gold",
+    "ly": 31.4,
+    "profit_per_t": 11784,
+    "from": {
+     "system": "Kalaik",
+     "station": "Ferguson Survey",
+     "ls": 405.735483,
+     "price": 44099,
+     "supply": 565,
+     "age": 33.55544979222223
+    },
+    "to": {
+     "system": "Cubeo",
+     "station": "Medupe City",
+     "ls": 332.428503,
+     "price": 55883,
+     "demand": 160063,
+     "age": 9.248529584166667
+    }
+   },
+   {
+    "commodity": "Palladium",
+    "ly": 20.66,
+    "profit_per_t": 11567,
+    "from": {
+     "system": "HIP 117035",
+     "station": "Kapteyn Port",
+     "ls": 4342.762631,
+     "price": 47454,
+     "supply": 447,
+     "age": 3.73404229
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.085072,
-     "price": 55883,
-     "demand": 156503,
-     "age": 2.037342691111111
+     "ls": 425.088426,
+     "price": 59021,
+     "demand": 127258,
+     "age": 3.7351962025
     }
    },
    {
@@ -102,36 +123,15 @@
      "ls": 405.735483,
      "price": 47482,
      "supply": 375,
-     "age": 10.062137344444444
+     "age": 33.551264761666665
     },
     "to": {
      "system": "Cubeo",
      "station": "Adelman Station",
-     "ls": 425.085072,
+     "ls": 425.088426,
      "price": 59021,
      "demand": 127258,
-     "age": 2.037342694722222
-    }
-   },
-   {
-    "commodity": "Palladium",
-    "ly": 31.6,
-    "profit_per_t": 11244,
-    "from": {
-     "system": "HIP 10786",
-     "station": "Reinhold Hub",
-     "ls": 106.942092,
-     "price": 47777,
-     "supply": 14652,
-     "age": 64.99880402444445
-    },
-    "to": {
-     "system": "Cubeo",
-     "station": "Adelman Station",
-     "ls": 425.085072,
-     "price": 59021,
-     "demand": 127258,
-     "age": 2.037342694722222
+     "age": 3.7351962025
     }
    }
   ]
